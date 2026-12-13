@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="600" viewBox="0 0 980 600"><rect width="980" height="600" fill="#11161d"/><text x="28.0" y="40.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="20" fill="#e8eef5" text-anchor="start" font-weight="600">Where the points went: omission, not arithmetic</text>
+<text x="28.0" y="64.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#8fa3b8" text-anchor="start" font-weight="normal">left: criteria the judge failed on the pilot memo · right: every failed criterion on the 42 dev-set rubric runs</text>
+<text x="28.0" y="96.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="13" fill="#4fd18b" text-anchor="start" font-weight="normal">pilot 2: passed 166 / 208 weighted points (43 of 48 criteria)</text>
+<text x="28.0" y="144.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#8fa3b8" text-anchor="start" font-weight="normal">#7</text>
+<rect x="58.0" y="130.0" width="132.0" height="16.0" rx="3" fill="#ff5d5d55" stroke="#ff5d5d" stroke-width="1.2"/>
+<text x="198.0" y="144.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11.5" fill="#ffb454" text-anchor="start" font-weight="normal">w4</text>
+<text x="58.0" y="162.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="10.5" fill="#e8eef5" text-anchor="start" font-weight="normal">The 13 min average-path lag is only derivable from the table, </text>
+<text x="28.0" y="210.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#8fa3b8" text-anchor="start" font-weight="normal">#11</text>
+<rect x="58.0" y="196.0" width="330.0" height="16.0" rx="3" fill="#ff5d5d55" stroke="#ff5d5d" stroke-width="1.2"/>
+<text x="396.0" y="210.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11.5" fill="#ffb454" text-anchor="start" font-weight="normal">w10</text>
+<text x="58.0" y="228.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="10.5" fill="#e8eef5" text-anchor="start" font-weight="normal">The required prediction-direction statement for Phase 1 wildfi</text>
+<text x="28.0" y="276.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#8fa3b8" text-anchor="start" font-weight="normal">#12</text>
+<rect x="58.0" y="262.0" width="330.0" height="16.0" rx="3" fill="#ff5d5d55" stroke="#ff5d5d" stroke-width="1.2"/>
+<text x="396.0" y="276.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11.5" fill="#ffb454" text-anchor="start" font-weight="normal">w10</text>
+<text x="58.0" y="294.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="10.5" fill="#e8eef5" text-anchor="start" font-weight="normal">The memo does not state the restriction applies to all Phase 1</text>
+<text x="28.0" y="342.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#8fa3b8" text-anchor="start" font-weight="normal">#23</text>
+<rect x="58.0" y="328.0" width="330.0" height="16.0" rx="3" fill="#ff5d5d55" stroke="#ff5d5d" stroke-width="1.2"/>
+<text x="396.0" y="342.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11.5" fill="#ffb454" text-anchor="start" font-weight="normal">w10</text>
+<text x="58.0" y="360.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="10.5" fill="#e8eef5" text-anchor="start" font-weight="normal">The memo closes Item 6, so it does not state that no item is c</text>
+<text x="28.0" y="408.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#8fa3b8" text-anchor="start" font-weight="normal">#38</text>
+<rect x="58.0" y="394.0" width="264.0" height="16.0" rx="3" fill="#ff5d5d55" stroke="#ff5d5d" stroke-width="1.2"/>
+<text x="330.0" y="408.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11.5" fill="#ffb454" text-anchor="start" font-weight="normal">w8</text>
+<text x="58.0" y="426.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="10.5" fill="#e8eef5" text-anchor="start" font-weight="normal">The required explicit statement that no run identifier is avai</text>
+<text x="28.0" y="504.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#8fa3b8" text-anchor="start" font-weight="normal">lost 42 points to 5 criteria</text>
+<text x="520.0" y="96.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="13" fill="#4fd18b" text-anchor="start" font-weight="normal">dev set: 432 failed criteria over 42 rubric runs</text>
+<rect x="520.0" y="128.0" width="330.0" height="22.0" rx="3" fill="#4fb3ff44" stroke="#4fb3ff" stroke-width="1.2"/>
+<text x="858.0" y="144.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#e8eef5" text-anchor="start" font-weight="600">177</text>
+<text x="520.0" y="160.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#e8eef5" text-anchor="start" font-weight="normal">omits a required item</text>
+<text x="542.0" y="160.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#8fa3b8" text-anchor="start" font-weight="normal"></text>
+<rect x="520.0" y="180.0" width="315.1" height="22.0" rx="3" fill="#4fb3ff44" stroke="#4fb3ff" stroke-width="1.2"/>
+<text x="843.1" y="196.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#e8eef5" text-anchor="start" font-weight="600">169</text>
+<text x="520.0" y="212.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#e8eef5" text-anchor="start" font-weight="normal">other</text>
+<text x="542.0" y="212.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#8fa3b8" text-anchor="start" font-weight="normal"></text>
+<rect x="520.0" y="232.0" width="83.9" height="22.0" rx="3" fill="#4fb3ff44" stroke="#4fb3ff" stroke-width="1.2"/>
+<text x="611.9" y="248.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#e8eef5" text-anchor="start" font-weight="600">45</text>
+<text x="520.0" y="264.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#e8eef5" text-anchor="start" font-weight="normal">deliverable missing</text>
+<text x="542.0" y="264.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#8fa3b8" text-anchor="start" font-weight="normal"></text>
+<rect x="520.0" y="284.0" width="35.4" height="22.0" rx="3" fill="#4fb3ff44" stroke="#4fb3ff" stroke-width="1.2"/>
+<text x="563.4" y="300.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#e8eef5" text-anchor="start" font-weight="600">19</text>
+<text x="520.0" y="316.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#e8eef5" text-anchor="start" font-weight="normal">wrong judgement</text>
+<text x="542.0" y="316.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#8fa3b8" text-anchor="start" font-weight="normal"></text>
+<rect x="520.0" y="336.0" width="35.4" height="22.0" rx="3" fill="#4fb3ff44" stroke="#4fb3ff" stroke-width="1.2"/>
+<text x="563.4" y="352.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#e8eef5" text-anchor="start" font-weight="600">19</text>
+<text x="520.0" y="368.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#e8eef5" text-anchor="start" font-weight="normal">form or headings</text>
+<text x="542.0" y="368.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#8fa3b8" text-anchor="start" font-weight="normal"></text>
+<rect x="520.0" y="388.0" width="5.6" height="22.0" rx="3" fill="#4fb3ff44" stroke="#4fb3ff" stroke-width="1.2"/>
+<text x="533.6" y="404.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="12" fill="#e8eef5" text-anchor="start" font-weight="600">3</text>
+<text x="520.0" y="420.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#e8eef5" text-anchor="start" font-weight="normal">wrong number carried</text>
+<text x="542.0" y="420.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11" fill="#8fa3b8" text-anchor="start" font-weight="normal"></text>
+<text x="520.0" y="540.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="10.5" fill="#8fa3b8" text-anchor="start" font-weight="normal">counts only — rubric weights differ per task and do not add up</text>
+<text x="28.0" y="576.0" font-family="Inter,Segoe UI,Helvetica,Arial" font-size="11.5" fill="#8fa3b8" text-anchor="start" font-weight="normal">Which metric moves: 177 of 432 failed criteria are a required statement never made; 3 are a wrong number.</text></svg>

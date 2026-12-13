@@ -1,0 +1,832 @@
+[
+ {
+  "id": "ab-off-backfeed",
+  "task": "backfeed-energization-reply",
+  "score": 0.16393442622950818,
+  "in": 6758293,
+  "out": 105097,
+  "calls": 134,
+  "wall": 1395.1,
+  "status": "done"
+ },
+ {
+  "id": "ab-on-backfeed",
+  "task": "backfeed-energization-reply",
+  "score": 0.16393442622950818,
+  "in": 12187736,
+  "out": 124203,
+  "calls": 178,
+  "wall": 1901.3,
+  "status": "done"
+ },
+ {
+  "id": "cite1-engineers-estimate-check",
+  "task": "engineers-estimate-check",
+  "score": 0.10869565217391304,
+  "in": 5980225,
+  "out": 149711,
+  "calls": 108,
+  "wall": 2125.9,
+  "status": "done"
+ },
+ {
+  "id": "count1-engineers-estimate-check",
+  "task": "engineers-estimate-check",
+  "score": 0.5434782608695652,
+  "in": 6561513,
+  "out": 169455,
+  "calls": 126,
+  "wall": 2191.3,
+  "status": "done"
+ },
+ {
+  "id": "dev1-cooling-water-flush-plan",
+  "task": "cooling-water-flush-plan",
+  "score": 0.258333,
+  "in": 11960038,
+  "out": 214004,
+  "calls": 168,
+  "wall": 1492.0,
+  "status": "done"
+ },
+ {
+  "id": "dev1-data-hall-device-takeoff",
+  "task": "data-hall-device-takeoff",
+  "score": 0.173913,
+  "in": 3300834,
+  "out": 73158,
+  "calls": 94,
+  "wall": 1897.9,
+  "status": "done"
+ },
+ {
+  "id": "dev1-data-hall-mep-routing-offset",
+  "task": "data-hall-mep-routing-offset",
+  "score": 0.0,
+  "in": 2683223,
+  "out": 112019,
+  "calls": 71,
+  "wall": 2081.8,
+  "status": "done"
+ },
+ {
+  "id": "dev1-division-26-specifications",
+  "task": "division-26-specifications",
+  "score": 0.185771,
+  "in": 19624282,
+  "out": 247115,
+  "calls": 211,
+  "wall": 1712.5,
+  "status": "done"
+ },
+ {
+  "id": "dev1-lv-cable-sizing",
+  "task": "lv-cable-sizing",
+  "score": 0.2813274840137371,
+  "in": 21933965,
+  "out": 282935,
+  "calls": 203,
+  "wall": 1713.4,
+  "status": "done"
+ },
+ {
+  "id": "dev10-data-hall-mep-routing",
+  "task": "data-hall-mep-routing",
+  "score": 0.0,
+  "in": 2588227,
+  "out": 96847,
+  "calls": 71,
+  "wall": 2146.1,
+  "status": "done"
+ },
+ {
+  "id": "dev10-foundation-strategy",
+  "task": "foundation-strategy",
+  "score": 0.3401057014999581,
+  "in": 10025618,
+  "out": 184914,
+  "calls": 147,
+  "wall": 2166.0,
+  "status": "done"
+ },
+ {
+  "id": "dev15-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 89339,
+  "out": 22445,
+  "calls": 17,
+  "wall": 2400.0,
+  "status": "done"
+ },
+ {
+  "id": "dev17-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 1035656,
+  "out": 60846,
+  "calls": 41,
+  "wall": 1204.6,
+  "status": "done"
+ },
+ {
+  "id": "dev18-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 40200,
+  "out": 2272,
+  "calls": 9,
+  "wall": 800.2,
+  "status": "done"
+ },
+ {
+  "id": "dev19-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 51460,
+  "out": 4166,
+  "calls": 11,
+  "wall": 2040.1,
+  "status": "done"
+ },
+ {
+  "id": "dev2-engineers-estimate-check",
+  "task": "engineers-estimate-check",
+  "score": 0.10869565217391304,
+  "in": 4497666,
+  "out": 93914,
+  "calls": 90,
+  "wall": 649.4,
+  "status": "done"
+ },
+ {
+  "id": "dev2-footing-settlement-verification",
+  "task": "footing-settlement-verification",
+  "score": 0.6774193548387096,
+  "in": 13702492,
+  "out": 148044,
+  "calls": 191,
+  "wall": 1294.3,
+  "status": "done"
+ },
+ {
+  "id": "dev21-fill-compaction-acceptance",
+  "task": "fill-compaction-acceptance",
+  "score": 0.1574074074074074,
+  "in": 7003249,
+  "out": 111813,
+  "calls": 109,
+  "wall": 860.6,
+  "status": "done"
+ },
+ {
+  "id": "dev21b-fill-compaction-attach",
+  "task": "fill-compaction-acceptance",
+  "score": 0.25925925925925924,
+  "in": 7575366,
+  "out": 123892,
+  "calls": 131,
+  "wall": 812.7,
+  "status": "done"
+ },
+ {
+  "id": "dev22-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 35857,
+  "out": 1536,
+  "calls": 8,
+  "wall": 1365.1,
+  "status": "done"
+ },
+ {
+  "id": "dev23-foundation-strategy",
+  "task": "foundation-strategy",
+  "score": 0.3868462498173432,
+  "in": 16652890,
+  "out": 237616,
+  "calls": 184,
+  "wall": 2073.5,
+  "status": "done"
+ },
+ {
+  "id": "dev25-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 321151,
+  "out": 50014,
+  "calls": 26,
+  "wall": 2117.9,
+  "status": "done"
+ },
+ {
+  "id": "dev26-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 67635,
+  "out": 10000,
+  "calls": 12,
+  "wall": 2167.2,
+  "status": "done"
+ },
+ {
+  "id": "dev28-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 795709,
+  "out": 65813,
+  "calls": 32,
+  "wall": 1358.6,
+  "status": "done"
+ },
+ {
+  "id": "dev28b-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 390388,
+  "out": 48220,
+  "calls": 24,
+  "wall": 1298.7,
+  "status": "done"
+ },
+ {
+  "id": "dev28c-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 264200,
+  "out": 25147,
+  "calls": 17,
+  "wall": 1215.3,
+  "status": "done"
+ },
+ {
+  "id": "dev28d-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 34701,
+  "out": 2393,
+  "calls": 8,
+  "wall": 1229.7,
+  "status": "done"
+ },
+ {
+  "id": "dev28e-data-center-site-model",
+  "task": "data-center-site-model",
+  "score": 0.0,
+  "in": 98431,
+  "out": 24281,
+  "calls": 11,
+  "wall": 1214.9,
+  "status": "done"
+ },
+ {
+  "id": "dev29-permission-to-operate-memo",
+  "task": "permission-to-operate-memo",
+  "score": 0.11363636363636363,
+  "in": 15276377,
+  "out": 154931,
+  "calls": 220,
+  "wall": 2281.1,
+  "status": "done"
+ },
+ {
+  "id": "dev3-emergency-spillway-check",
+  "task": "emergency-spillway-check",
+  "score": 0.5405405405405406,
+  "in": 4645627,
+  "out": 90954,
+  "calls": 85,
+  "wall": 656.7,
+  "status": "done"
+ },
+ {
+  "id": "dev3-fill-compaction-acceptance",
+  "task": "fill-compaction-acceptance",
+  "score": 0.12962962962962962,
+  "in": 8336183,
+  "out": 121578,
+  "calls": 131,
+  "wall": 884.3,
+  "status": "done"
+ },
+ {
+  "id": "dev3-les-mesh-resolution",
+  "task": "les-mesh-resolution",
+  "score": 0.12195121951219512,
+  "in": 11411115,
+  "out": 185629,
+  "calls": 132,
+  "wall": 1474.6,
+  "status": "done"
+ },
+ {
+  "id": "dev30-solar-supplemental-review",
+  "task": "solar-supplemental-review",
+  "score": 0.7142857142857143,
+  "in": 6068038,
+  "out": 122438,
+  "calls": 122,
+  "wall": 1327.9,
+  "status": "done"
+ },
+ {
+  "id": "dev31-fill-compaction-acceptance",
+  "task": "fill-compaction-acceptance",
+  "score": 0.14814814814814814,
+  "in": 10288217,
+  "out": 138063,
+  "calls": 148,
+  "wall": 1235.0,
+  "status": "done"
+ },
+ {
+  "id": "dev31-shoring-design-verification",
+  "task": "shoring-design-verification",
+  "score": 0.3114754098360656,
+  "in": 7505683,
+  "out": 104110,
+  "calls": 113,
+  "wall": 1986.3,
+  "status": "done"
+ },
+ {
+  "id": "dev32-permission-to-operate-memo",
+  "task": "permission-to-operate-memo",
+  "score": 0.11363636363636363,
+  "in": 6594965,
+  "out": 112550,
+  "calls": 117,
+  "wall": 1526.0,
+  "status": "done"
+ },
+ {
+  "id": "dev33-permission-to-operate-memo",
+  "task": "permission-to-operate-memo",
+  "score": 0.11363636363636363,
+  "in": 8836482,
+  "out": 126030,
+  "calls": 140,
+  "wall": 1389.4,
+  "status": "done"
+ },
+ {
+  "id": "dev34-shoring-design-verification",
+  "task": "shoring-design-verification",
+  "score": 0.3114754098360656,
+  "in": 9880221,
+  "out": 113749,
+  "calls": 152,
+  "wall": 1311.2,
+  "status": "done"
+ },
+ {
+  "id": "dev35-fire-test-validation-memo",
+  "task": "fire-test-validation-memo",
+  "score": 0.6538461538461539,
+  "in": 11059731,
+  "out": 135780,
+  "calls": 146,
+  "wall": 1468.0,
+  "status": "done"
+ },
+ {
+  "id": "dev37-fire-test-validation-memo",
+  "task": "fire-test-validation-memo",
+  "score": 0.7596153846153846,
+  "in": 16006689,
+  "out": 171514,
+  "calls": 206,
+  "wall": 1818.7,
+  "status": "done"
+ },
+ {
+  "id": "dev38-emergency-spillway-check",
+  "task": "emergency-spillway-check",
+  "score": 0.7027027027027027,
+  "in": 10997955,
+  "out": 166086,
+  "calls": 163,
+  "wall": 1429.1,
+  "status": "done"
+ },
+ {
+  "id": "dev39-fill-compaction-acceptance",
+  "task": "fill-compaction-acceptance",
+  "score": 0.17592592592592593,
+  "in": 7459102,
+  "out": 118398,
+  "calls": 129,
+  "wall": 1520.3,
+  "status": "done"
+ },
+ {
+  "id": "dev4-footing-settlement-verification",
+  "task": "footing-settlement-verification",
+  "score": 0.2903225806451613,
+  "in": 13363638,
+  "out": 152239,
+  "calls": 178,
+  "wall": 1292.2,
+  "status": "done"
+ },
+ {
+  "id": "dev40-les-mesh-resolution",
+  "task": "les-mesh-resolution",
+  "score": 0.23170731707317074,
+  "in": 8162849,
+  "out": 155302,
+  "calls": 140,
+  "wall": 1860.8,
+  "status": "done"
+ },
+ {
+  "id": "dev41-compaction-record",
+  "task": "fill-compaction-acceptance",
+  "score": 0.1574074074074074,
+  "in": 7654571,
+  "out": 107956,
+  "calls": 123,
+  "wall": 908.0,
+  "status": "done"
+ },
+ {
+  "id": "dev43-compaction-evidence",
+  "task": "fill-compaction-acceptance",
+  "score": 0.16666666666666666,
+  "in": 7472475,
+  "out": 148454,
+  "calls": 117,
+  "wall": 1229.2,
+  "status": "done"
+ },
+ {
+  "id": "dev44-fill-compaction-abstracts",
+  "task": "fill-compaction-acceptance",
+  "score": 0.1574074074074074,
+  "in": 3793544,
+  "out": 103509,
+  "calls": 81,
+  "wall": 1187.4,
+  "status": "done"
+ },
+ {
+  "id": "dev45-engineers-estimate",
+  "task": "engineers-estimate-check",
+  "score": 0.34782608695652173,
+  "in": 6441475,
+  "out": 142303,
+  "calls": 119,
+  "wall": 1448.0,
+  "status": "done"
+ },
+ {
+  "id": "dev46-backfeed-energization",
+  "task": "backfeed-energization-reply",
+  "score": 0.16393442622950818,
+  "in": 7719364,
+  "out": 95075,
+  "calls": 146,
+  "wall": 1089.9,
+  "status": "done"
+ },
+ {
+  "id": "dev47-device-takeoff",
+  "task": "data-hall-device-takeoff",
+  "score": 0.13913,
+  "in": 4843278,
+  "out": 89267,
+  "calls": 112,
+  "wall": 2153,
+  "status": "killed_after_submission"
+ },
+ {
+  "id": "dev48-latefix-fill-compaction",
+  "task": "fill-compaction-acceptance",
+  "score": 0.12037037037037036,
+  "in": 3522484,
+  "out": 92693,
+  "calls": 85,
+  "wall": 1040.7,
+  "status": "done"
+ },
+ {
+  "id": "dev49-fixrounds",
+  "task": "fill-compaction-acceptance",
+  "score": 0.16666666666666666,
+  "in": 3272927,
+  "out": 93309,
+  "calls": 79,
+  "wall": 1044.7,
+  "status": "done"
+ },
+ {
+  "id": "dev5-fire-solve-convergence",
+  "task": "fire-solve-convergence",
+  "score": 0.3798449612403101,
+  "in": 10042378,
+  "out": 134111,
+  "calls": 138,
+  "wall": 1552.1,
+  "status": "done"
+ },
+ {
+  "id": "dev5-pre-application-capacity-response",
+  "task": "pre-application-capacity-response",
+  "score": 0.48717948717948717,
+  "in": 5397993,
+  "out": 111131,
+  "calls": 91,
+  "wall": 939.7,
+  "status": "done"
+ },
+ {
+  "id": "dev5-shoring-design-verification",
+  "task": "shoring-design-verification",
+  "score": 0.48360655737704916,
+  "in": 17113232,
+  "out": 156476,
+  "calls": 195,
+  "wall": 1483.9,
+  "status": "done"
+ },
+ {
+  "id": "dev50-cheap900",
+  "task": "fill-compaction-acceptance",
+  "score": 0.17592592592592593,
+  "in": 549065,
+  "out": 33085,
+  "calls": 22,
+  "wall": 688.4,
+  "status": "done"
+ },
+ {
+  "id": "dev51-cheap900b",
+  "task": "fill-compaction-acceptance",
+  "score": 0.12962962962962962,
+  "in": 2081731,
+  "out": 63995,
+  "calls": 51,
+  "wall": 776.5,
+  "status": "done"
+ },
+ {
+  "id": "dev52-cooling-water-r2",
+  "task": "cooling-water-flush-plan",
+  "score": 0.194444,
+  "in": 4083272,
+  "out": 70271,
+  "calls": 87,
+  "wall": 2255.8,
+  "status": "done"
+ },
+ {
+  "id": "dev53-division-26-r2",
+  "task": "division-26-specifications",
+  "score": 0.0,
+  "in": 9016547,
+  "out": 108266,
+  "calls": 126,
+  "wall": 2070.3,
+  "status": "done"
+ },
+ {
+  "id": "dev55-division-26-pkgcheck-r2",
+  "task": "division-26-specifications",
+  "score": 0.170741,
+  "in": 14573905,
+  "out": 193823,
+  "calls": 195,
+  "wall": 2110.3,
+  "status": "done"
+ },
+ {
+  "id": "dev56-heat-rejection-r2",
+  "task": "heat-rejection-life-cycle-cost",
+  "score": 0.278571,
+  "in": 11343801,
+  "out": 128873,
+  "calls": 124,
+  "wall": 2200.4,
+  "status": "done"
+ },
+ {
+  "id": "dev59-roof-deck-r3",
+  "task": "roof-deck-design",
+  "score": null,
+  "in": 875504,
+  "out": 11686,
+  "calls": 33,
+  "wall": 1140.2,
+  "status": "done"
+ },
+ {
+  "id": "dev6-backfeed-energization-reply",
+  "task": "backfeed-energization-reply",
+  "score": 0.16393442622950818,
+  "in": 9791547,
+  "out": 128399,
+  "calls": 151,
+  "wall": 1292.1,
+  "status": "done"
+ },
+ {
+  "id": "dev6-landscape-sheet-revision",
+  "task": "landscape-sheet-revision",
+  "score": 0.2857142857142857,
+  "in": 16198304,
+  "out": 214474,
+  "calls": 158,
+  "wall": 1536.2,
+  "status": "done"
+ },
+ {
+  "id": "dev60-roof-deck-r4",
+  "task": "roof-deck-design",
+  "score": null,
+  "in": 1469762,
+  "out": 23414,
+  "calls": 50,
+  "wall": 2291.7,
+  "status": "done"
+ },
+ {
+  "id": "dev62-roof-deck-r6",
+  "task": "roof-deck-design",
+  "score": 0.25,
+  "in": 9539996,
+  "out": 213385,
+  "calls": 132,
+  "wall": 2051.0,
+  "status": "done"
+ },
+ {
+  "id": "dev63-mv-conveyance-r2",
+  "task": "mv-conveyance-study",
+  "score": 0.22833649109511178,
+  "in": 10824991,
+  "out": 171298,
+  "calls": 131,
+  "wall": 1674.3,
+  "status": "done"
+ },
+ {
+  "id": "dev64-mep-offset-r2",
+  "task": "data-hall-mep-routing-offset",
+  "score": 0.0,
+  "in": 3607867,
+  "out": 137488,
+  "calls": 74,
+  "wall": 2400.1,
+  "status": "done"
+ },
+ {
+  "id": "dev65-pre-app-capacity-r2",
+  "task": "pre-application-capacity-response",
+  "score": 0.23076923076923078,
+  "in": 5029296,
+  "out": 97047,
+  "calls": 110,
+  "wall": 898.8,
+  "status": "done"
+ },
+ {
+  "id": "dev7-frame-extension-method",
+  "task": "frame-extension-method",
+  "score": 0.36,
+  "in": 6427902,
+  "out": 155388,
+  "calls": 107,
+  "wall": 1723.3,
+  "status": "done"
+ },
+ {
+  "id": "dev7-mv-conveyance-study",
+  "task": "mv-conveyance-study",
+  "score": 0.2503827207275483,
+  "in": 12160857,
+  "out": 219061,
+  "calls": 169,
+  "wall": 1570.2,
+  "status": "done"
+ },
+ {
+  "id": "dev8-heat-rejection-life-cycle-cost",
+  "task": "heat-rejection-life-cycle-cost",
+  "score": 0.257143,
+  "in": 9779934,
+  "out": 113779,
+  "calls": 112,
+  "wall": 2173.8,
+  "status": "done"
+ },
+ {
+  "id": "dev8-roof-deck-design",
+  "task": "roof-deck-design",
+  "score": 0.32619,
+  "in": 12436603,
+  "out": 262999,
+  "calls": 160,
+  "wall": 1856.1,
+  "status": "done"
+ },
+ {
+  "id": "dev8-seismic-diaphragm-shear",
+  "task": "seismic-diaphragm-shear",
+  "score": 0.2806722689075631,
+  "in": 9741656,
+  "out": 179616,
+  "calls": 118,
+  "wall": 2056.0,
+  "status": "done"
+ },
+ {
+  "id": "dev8-wind-diaphragm-shear",
+  "task": "wind-diaphragm-shear",
+  "score": 0.21587301587301594,
+  "in": 9897542,
+  "out": 165586,
+  "calls": 131,
+  "wall": 2195.1,
+  "status": "done"
+ },
+ {
+  "id": "dev9-solar-supplemental-review",
+  "task": "solar-supplemental-review",
+  "score": 0.9090909090909091,
+  "in": 4618086,
+  "out": 104890,
+  "calls": 104,
+  "wall": 1734.0,
+  "status": "done"
+ },
+ {
+  "id": "dev9b-eor-review-corrections",
+  "task": "eor-review-corrections",
+  "score": 0.22470588235294117,
+  "in": 9142195,
+  "out": 146903,
+  "calls": 134,
+  "wall": 1852.8,
+  "status": "done"
+ },
+ {
+  "id": "pilot1-a",
+  "task": "data-hall-mep-routing",
+  "score": 0.0,
+  "in": 5312798,
+  "out": 152069,
+  "calls": 111,
+  "wall": 1368.2,
+  "status": "done"
+ },
+ {
+  "id": "pilot2-a",
+  "task": "fire-test-validation-memo",
+  "score": 0.7980769230769231,
+  "in": 11182022,
+  "out": 172700,
+  "calls": 149,
+  "wall": 920.5,
+  "status": "done"
+ },
+ {
+  "id": "pilot2-b",
+  "task": "fire-test-validation-memo",
+  "score": 0.5913461538461539,
+  "in": 5980964,
+  "out": 107203,
+  "calls": 121,
+  "wall": 1102.4,
+  "status": "done"
+ },
+ {
+  "id": "pilot2-c",
+  "task": "fire-test-validation-memo",
+  "score": 0.8076923076923077,
+  "in": 8878201,
+  "out": 120600,
+  "calls": 141,
+  "wall": 1823.2,
+  "status": "done"
+ },
+ {
+  "id": "pilot2-d-fire-test-validation-memo",
+  "task": "fire-test-validation-memo",
+  "score": 0.6153846153846154,
+  "in": 9703192,
+  "out": 125329,
+  "calls": 180,
+  "wall": 1050.6,
+  "status": "done"
+ },
+ {
+  "id": "takeoff1-data-hall-device-takeoff",
+  "task": "data-hall-device-takeoff",
+  "score": 0.173913,
+  "in": 3640297,
+  "out": 67817,
+  "calls": 84,
+  "wall": 2142.5,
+  "status": "done"
+ }
+]
